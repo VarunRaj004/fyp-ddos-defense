@@ -1,38 +1,8 @@
 {
   "shown_ids": [
-    "curated:11",
-    "curated:1",
-    "doi:10.3390/electronics14020229",
-    "curated:4",
-    "curated:6",
-    "curated:16",
-    "curated:30",
-    "curated:21",
-    "curated:10",
-    "curated:19",
-    "curated:25",
-    "curated:28",
-    "curated:5",
-    "curated:29",
-    "curated:26",
-    "curated:8",
-    "curated:17",
-    "curated:7",
-    "curated:3",
-    "curated:18",
-    "curated:14",
-    "curated:23",
-    "curated:13",
-    "curated:2",
-    "curated:9",
-    "curated:22",
-    "curated:15",
-    "curated:24",
-    "curated:20",
-    "curated:12",
-    "curated:27"
+    "curated:3"
   ],
-  "cycle": 4,
-  "total_shown": 152,
-  "last_run_date": "2026-12-13"
+  "cycle": 5,
+  "total_shown": 153,
+  "last_run_date": "2026-12-14"
 }
