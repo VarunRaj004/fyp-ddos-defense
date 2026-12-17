@@ -2,9 +2,10 @@
   "shown_ids": [
     "curated:3",
     "curated:20",
-    "curated:1"
+    "curated:1",
+    "curated:22"
   ],
   "cycle": 5,
-  "total_shown": 155,
-  "last_run_date": "2026-12-16"
+  "total_shown": 156,
+  "last_run_date": "2026-12-17"
 }
